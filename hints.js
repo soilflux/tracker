@@ -265,7 +265,7 @@ function wothAndBarrenProcessing() {
 				document.getElementById("woth" + wothNumber + "_text" + 6).innerHTML="";
 				document.getElementById("woth" + wothNumber + "_text" + 7).innerHTML="";
 				for (var k = 0; k<Items.length; k++) {
-					if (Items[k] == "light_arrows" && document.getElementById("presets").value != "S8" && document.getElementById("presets").value != "S9") {continue;}
+					if (Items[k] == "light_arrows" && document.getElementById("presets").value != "S8" && document.getElementById("presets").value != "S9" && document.getElementById("presets").value != "S10") {continue;}
 					if (Items[k] == "farores_wind" && document.getElementById("presets").value != "S9") {continue;}
 					if (Items[k] == "serenade" && document.getElementById("presets").value != "S9") {continue;}
 					if (Items[k] == "prelude" && document.getElementById("presets").value != "S9") {continue;}

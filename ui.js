@@ -1186,6 +1186,7 @@ function updateLogicInfo() {
 	if (document.getElementById("presets").value == "SGL_2025") {Rules.kzSkip = true; chusInBigChests = true; document.getElementById("bosskeys").value = "DUNGEON_ONLY"; document.getElementById("shuffleOcarinas").value = "OFF"; document.getElementById("ganonsBridge").value = "3_STONES"; document.getElementById("closedDeku").value = "CLOSED"; document.getElementById("closedFountain").value = "CLOSED"; document.getElementById("blueFireArrows").value = "ON"; document.getElementById("keysanity").value = "OFF"; document.getElementById("cowSanity").value = "OFF"; document.getElementById("shuffleGerudoCard").value = "OFF"; document.getElementById("shuffleBeanPack").value = "OFF"; document.getElementById("preplantedBeans").value = "OFF"; document.getElementById("shuffleExpensivePurchases").value = "OFF"; document.getElementById("ganonBKSetting").value = "LACS"; document.getElementById("csmc").value = "ON"; document.getElementById("shopSanity").value = "OFF"; document.getElementById("scrubSanity").value = "OFF"; document.getElementById("FAE_option").value = "BANNED"; document.getElementById("erOption").value = "OFF"; document.getElementById("skullSanity").value = "OFF"; document.getElementById("hints_type").value = "PATH"; document.getElementById("barren_text").style.display = "inline-block"; document.getElementById("barren_input1").style.display = "inline-block"; document.getElementById("barren_input2").style.display = "inline-block"; document.getElementById("barren_input3").style.display = "inline-block"; document.getElementById("barren_input4").style.display = "inline-block"; document.getElementById("barren_input5").style.display = "inline-block"; document.getElementById("markAdultLocation").value = "tot"; alwaysHints = ["tokens_20", "tokens_30", "tokens_40", "tokens_50", "nocturneSpot", "frogs_2", "theater_skull"]; Player.prelude = true; Player.farores_wind = true; Known.farores_wind = true; Player.lens = true; Known.lens = true;}
 	if (document.getElementById("presets").value == "S8") {Rules.kzSkip = true; document.getElementById("bosskeys").value = "DUNGEON_ONLY"; document.getElementById("shuffleOcarinas").value = "OFF"; document.getElementById("ganonsBridge").value = "VANILLA"; document.getElementById("closedDeku").value = "CLOSED"; document.getElementById("closedFountain").value = "CLOSED"; document.getElementById("blueFireArrows").value = "ON"; document.getElementById("keysanity").value = "OFF"; document.getElementById("cowSanity").value = "OFF"; document.getElementById("shuffleGerudoCard").value = "OFF"; document.getElementById("shuffleBeanPack").value = "OFF"; document.getElementById("preplantedBeans").value = "OFF"; document.getElementById("shuffleExpensivePurchases").value = "OFF"; document.getElementById("ganonBKSetting").value = "NONE"; document.getElementById("csmc").value = "ON"; document.getElementById("shopSanity").value = "OFF"; document.getElementById("scrubSanity").value = "OFF"; document.getElementById("FAE_option").value = "BANNED"; document.getElementById("erOption").value = "OFF"; document.getElementById("skullSanity").value = "OFF"; document.getElementById("hints_type").value = "PATH"; document.getElementById("barren_text").style.display = "inline-block"; document.getElementById("barren_input1").style.display = "inline-block"; document.getElementById("barren_input2").style.display = "inline-block"; document.getElementById("barren_input3").style.display = "inline-block"; document.getElementById("barren_input4").style.display = "none"; document.getElementById("barren_input5").style.display = "none"; document.getElementById("markAdultLocation").value = "tot"; alwaysHints = ["tokens_30", "tokens_40", "tokens_50", "oot", "nocturneSpot", "trade_quest", "frogs_2", "theater_skull"];}
 	if (document.getElementById("presets").value == "S9") {Rules.kzSkip = true; document.getElementById("bosskeys").value = "DUNGEON_ONLY"; document.getElementById("shuffleOcarinas").value = "OFF"; document.getElementById("ganonsBridge").value = "VANILLA"; document.getElementById("closedDeku").value = "CLOSED"; document.getElementById("closedFountain").value = "CLOSED"; document.getElementById("blueFireArrows").value = "ON"; document.getElementById("keysanity").value = "OFF"; document.getElementById("cowSanity").value = "OFF"; document.getElementById("shuffleGerudoCard").value = "OFF"; document.getElementById("shuffleBeanPack").value = "OFF"; document.getElementById("preplantedBeans").value = "OFF"; document.getElementById("shuffleExpensivePurchases").value = "OFF"; document.getElementById("ganonBKSetting").value = "NONE"; document.getElementById("csmc").value = "ON"; document.getElementById("shopSanity").value = "OFF"; document.getElementById("scrubSanity").value = "OFF"; document.getElementById("FAE_option").value = "ALLOWED"; document.getElementById("erOption").value = "DUNGEONS"; document.getElementById("skullSanity").value = "OFF"; document.getElementById("hints_type").value = "PATH"; document.getElementById("barren_text").style.display = "inline-block"; document.getElementById("barren_input1").style.display = "inline-block"; document.getElementById("barren_input2").style.display = "inline-block"; document.getElementById("barren_input3").style.display = "none"; document.getElementById("barren_input4").style.display = "none"; document.getElementById("barren_input5").style.display = "none"; document.getElementById("markAdultLocation").value = "tot"; alwaysHints = ["tokens_30", "tokens_40", "tokens_50", "oot", "nocturneSpot", "trade_quest", "frogs_2", "theater_skull"];}
+	if (document.getElementById("presets").value == "S10") {Rules.kzSkip = true; document.getElementById("bosskeys").value = "DUNGEON_ONLY"; document.getElementById("shuffleOcarinas").value = "OFF"; document.getElementById("ganonsBridge").value = "VANILLA"; document.getElementById("closedDeku").value = "CLOSED"; document.getElementById("closedFountain").value = "CLOSED"; document.getElementById("blueFireArrows").value = "ON"; document.getElementById("keysanity").value = "OFF"; document.getElementById("cowSanity").value = "OFF"; document.getElementById("shuffleGerudoCard").value = "OFF"; document.getElementById("shuffleBeanPack").value = "OFF"; document.getElementById("preplantedBeans").value = "OFF"; document.getElementById("shuffleExpensivePurchases").value = "OFF"; document.getElementById("ganonBKSetting").value = "NONE"; document.getElementById("csmc").value = "ON"; document.getElementById("shopSanity").value = "OFF"; document.getElementById("scrubSanity").value = "OFF"; document.getElementById("FAE_option").value = "ALLOWED"; document.getElementById("erOption").value = "OFF"; document.getElementById("skullSanity").value = "OFF"; document.getElementById("hints_type").value = "PATH"; document.getElementById("barren_text").style.display = "inline-block"; document.getElementById("barren_input1").style.display = "inline-block"; document.getElementById("barren_input2").style.display = "inline-block"; document.getElementById("barren_input3").style.display = "inline-block"; document.getElementById("barren_input4").style.display = "none"; document.getElementById("barren_input5").style.display = "none"; document.getElementById("markAdultLocation").value = "tot"; alwaysHints = ["tokens_30", "tokens_40", "tokens_50", "oot", "nocturneSpot", "trade_quest", "frogs_2", "theater_skull"];}
 	
 	if (document.getElementById("presets").value == "LEAGUE_S9") {
 		document.getElementById("important_hints_div").style.display = "block";
@@ -1203,13 +1204,22 @@ function updateLogicInfo() {
 		document.getElementById("woth_input5").style.display = "inline";
 	else
 		document.getElementById("woth_input5").style.display = "none";
-	if(document.getElementById("presets").value == "LEAGUE_S7" || document.getElementById("presets").value == "S9")
+	if(document.getElementById("presets").value == "LEAGUE_S7" || document.getElementById("presets").value == "LEAGUE_S9" || document.getElementById("presets").value == "S9") {
 		document.getElementById("woth_input6").style.display = "inline";
-	else
+		document.getElementById("woth_input7").style.display = "inline";
+		document.getElementById("woth_input8").style.display = "inline";
+	}
+	else {
 		document.getElementById("woth_input6").style.display = "none";
+		document.getElementById("woth_input7").style.display = "none";
+		document.getElementById("woth_input8").style.display = "none";
+	}
 	
 	if(document.getElementById("hints_type").value == "PATH") { 
-		document.getElementById("woth_text").innerHTML = "Path / Important / Lights"; 
+		if(document.getElementById("presets").value == "S10")
+			document.getElementById("woth_text").innerHTML = "Path / Lights"; 
+		else
+			document.getElementById("woth_text").innerHTML = "Path / Important / Lights"; 
 		document.getElementById("path_boss1").style.display = "inline-block"; 
 		document.getElementById("path_boss2").style.display = "inline-block"; 
 		document.getElementById("path_boss3").style.display = "inline-block"; 
@@ -1218,10 +1228,16 @@ function updateLogicInfo() {
 			document.getElementById("path_boss5").style.display = "inline-block";
 		else
 			document.getElementById("path_boss5").style.display = "none";
-		if(document.getElementById("presets").value == "LEAGUE_S7" || document.getElementById("presets").value == "S9")
+		if(document.getElementById("presets").value == "LEAGUE_S7" || document.getElementById("presets").value == "LEAGUE_S9" || document.getElementById("presets").value == "S9") {
 			document.getElementById("path_boss6").style.display = "inline-block"; 
-		else
+			document.getElementById("path_boss7").style.display = "inline-block"; 
+			document.getElementById("path_boss8").style.display = "inline-block"; 
+		}
+		else {
 			document.getElementById("path_boss6").style.display = "none"; 
+			document.getElementById("path_boss7").style.display = "none"; 
+			document.getElementById("path_boss8").style.display = "none"; 
+		}
 		document.getElementById("path_arrow1").style.display = "inline";
 		document.getElementById("path_arrow2").style.display = "inline"; 
 		document.getElementById("path_arrow3").style.display = "inline"; 
@@ -1230,10 +1246,16 @@ function updateLogicInfo() {
 			document.getElementById("path_arrow5").style.display = "inline";
 		else
 			document.getElementById("path_arrow5").style.display = "none";
-		if(document.getElementById("presets").value == "LEAGUE_S7" || document.getElementById("presets").value == "S9")
+		if(document.getElementById("presets").value == "LEAGUE_S7" || document.getElementById("presets").value == "LEAGUE_S9" || document.getElementById("presets").value == "S9") {
 			document.getElementById("path_arrow6").style.display = "inline";
-		else
+			document.getElementById("path_arrow7").style.display = "inline";
+			document.getElementById("path_arrow8").style.display = "inline";
+		}
+		else {
 			document.getElementById("path_arrow6").style.display = "none";
+			document.getElementById("path_arrow7").style.display = "none";
+			document.getElementById("path_arrow8").style.display = "none";
+		}
 	}
 	else {
 		document.getElementById("woth_text").innerHTML = "WOTH"; 
